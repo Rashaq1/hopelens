@@ -2,7 +2,7 @@
 
 AR smart glasses that detect and classify burn injuries **in real time, fully offline, hands-free** — built for humanitarian crisis zones where medical infrastructure, trained responders, and network connectivity are all scarce.
 
-📄 **Paper accepted** — *"HopeLens: AI-Powered First-Aid Technology for Humanitarian Crisis"*, to appear in the **HCI International proceedings (Springer)**, Universal Access in Human–Computer Interaction. Link will be added when the proceedings go live.
+📄 **Published:** [*HopeLens: AI-Powered First-Aid Technology for Humanitarian Crisis*](https://link.springer.com/chapter/10.1007/978-3-032-29653-5_15) — in *Universal Access in Human-Computer Interaction* (HCI International), Springer **Lecture Notes in Computer Science**, 2026, pp. 243–256. DOI: `10.1007/978-3-032-29653-5_15`
 
 🏆 **1st Place + Exceptional Innovation Award** — King Salman Humanitarian Aid & Relief Centre × Alfaisal University Hackathon (2025) · Featured at the **UNDP Human Capital Initiative Dialogue**.
 
